@@ -1,0 +1,321 @@
+<!--
+    123696 - CityTalent
+    123575 - CityTech
+    123678 - ProductionTalent
+    123547 - ProductionTech
+    123579 - HarbourTech
+    123704 - HarbourTalent
+    123538 - Artefacts
+    120301 - Animals
+    123204 - Plants
+-->
+<ModOps>
+    <ModOp Type="add" GUID="123704" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811000</Asset>
+		</Item>
+	</ModOp>
+    
+    <ModOp Type="add" GUID="123579" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811001</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123704" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811002</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123579" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811003</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123579" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811004</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123704" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811005</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="120301" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811006</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123538" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811007</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811008</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811009</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811010</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811011</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811012</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811013</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811016</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811022</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811023</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811024</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123575" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811025</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811026</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811027</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811028</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811029</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811030</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811032</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811033</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811034</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811035</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811036</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123696" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811037</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811038</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811039</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811040</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811041</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811042</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811043</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811044</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811046</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811045</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811047</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123678" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811048</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811049</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811050</Asset>
+		</Item>
+	</ModOp>
+
+    <ModOp Type="add" GUID="123547" Path="/Values/AssetPool/AssetList">
+		<Item>
+			<Probability>0</Probability>
+            <Asset>6811051</Asset>
+		</Item>
+	</ModOp>
+
+</ModOps>
